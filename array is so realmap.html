@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="product_active"></p>
+
+    <script>
+        var numbers =[40,10,75,23,81,3,12];
+
+        function myFunction(num) {
+            return num * 10; 
+        }
+        var newarray = numbers.map(myFunction);
+        document.getElementById("product_active").innerHTML = newarray;
+    </script>
+</body>
+</html>
